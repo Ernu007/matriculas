@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Matrículas 2027</title>
+<meta name="description" content="Escolhe a classe, preenche a ficha e envia à secretaria pelo WhatsApp.">
+<link rel="stylesheet" href="../ficha.css">
+</head>
+<body>
+<p class="aviso" id="aviso" hidden>Proposta feita pela GBS. Ainda não é a página oficial da escola.</p>
+<header class="topo">
+  <p class="ano" id="ano"></p>
+  <h1 id="nome">Página de matrícula</h1>
+  <p id="zona"></p>
+  <p class="prazo" id="prazo" hidden></p>
+</header>
+<main>
+  <noscript><p class="erro">Esta página precisa de JavaScript. Liga ou escreve directamente à secretaria.</p></noscript>
+  <p class="erro" id="vazio" hidden>Este link está incompleto. Pede à escola que o envie outra vez.</p>
+  <form id="ficha" hidden novalidate>
+    <fieldset>
+      <legend id="pergunta"></legend>
+      <div class="classes" id="classes"></div>
+      <p class="falta" id="e-classe" hidden>Escolhe uma opção para continuar.</p>
+    </fieldset>
+    <fieldset class="caderno">
+      <legend>Ficha</legend>
+      <label><span id="l-aluno"></span><input name="aluno" id="aluno" autocomplete="off" maxlength="80" aria-describedby="e-aluno"></label>
+      <p class="falta" id="e-aluno" hidden>Escreve o nome completo.</p>
+      <label><span id="l-nasc"></span><input name="nascimento" id="nascimento" type="date"></label>
+      <label id="b-enc"><span>Encarregado de educação</span><input name="encarregado" id="encarregado" autocomplete="name" maxlength="80"></label>
+      <label><span>Telemóvel para a secretaria ligar</span><input name="contacto" id="contacto" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" aria-describedby="e-contacto"></label>
+      <p class="falta" id="e-contacto" hidden>O número deve ter 9 dígitos e começar por 82 a 87.</p>
+      <div class="linha" id="situacao" role="radiogroup" aria-label="Situação"></div>
+      <label class="marca" id="b-transp"><input type="checkbox" id="transporte"><span>Preciso de transporte escolar</span></label>
+    </fieldset>
+    <fieldset id="b-docs">
+      <legend>Documentos</legend>
+      <p class="ajuda">Marca os que já tens. A secretaria vê o que falta.</p>
+      <div id="docs"></div>
+    </fieldset>
+    <section class="conta" id="conta" aria-live="polite" hidden></section>
+    <p class="nota" id="nota" hidden></p>
+    <button type="submit" id="enviar">Enviar à secretaria pelo WhatsApp</button>
+    <section id="previa" class="previa" hidden><p class="ajuda">A secretaria recebe isto no WhatsApp:</p><pre id="recebe"></pre></section>
+    <p class="ajuda">Abre o WhatsApp com a ficha escrita. Só segue quando carregares em enviar. Esta página não guarda os teus dados.</p>
+  </form>
+</main>
+<footer><a id="mapa" target="_blank" rel="noopener" hidden>Ver no mapa</a><a id="ligar" hidden></a></footer>
+<script type="module" src="../ficha.js"></script>
+</body>
+</html>

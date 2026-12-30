@@ -1,0 +1,34 @@
+:root { --tinta: #1b2333; --fraca: #55607a; --linha: #c3d5ee; --azul: #1d4fa3; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: #eef2f8; color: var(--tinta); font: 17px/1.55 Verdana, "Segoe UI", system-ui, sans-serif; }
+header { background: var(--azul); color: #fff; padding: 44px max(16px, calc((100% - 1080px) / 2 + 16px)) 40px; }
+main, .preco, footer { max-width: 1080px; margin-inline: auto; }
+h1 { font-size: clamp(30px, 6vw, 52px); line-height: 1.1; letter-spacing: -.02em; margin-block: 0 16px; max-width: 19ch; text-wrap: balance; }
+header p { margin-block: 0; max-width: 58ch; }
+h2 { font-size: 24px; margin: 0 0 16px; line-height: 1.25; }
+main { display: grid; gap: 26px; padding: 26px 16px; }
+@media (min-width: 900px) { main { grid-template-columns: 1fr 400px; } .ver { position: sticky; top: 16px; align-self: start; } }
+form, .ver { min-width: 0; }
+form label:not(.marca) { display: block; margin-bottom: 14px; font-size: 15px; font-weight: 700; }
+input:not([type=radio], [type=checkbox]), select, textarea { display: block; width: 100%; min-height: 46px; margin-top: 4px; padding: 9px 12px; border: 1px solid #7f8ea8; border-radius: 6px; background: #fff; color: var(--tinta); font: inherit; font-size: 17px; font-weight: 400; }
+textarea { resize: vertical; }
+.marca { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+.marca input { width: 22px; height: 22px; accent-color: var(--azul); }
+fieldset { border: 0; padding: 0; margin: 14px 0 0; }
+legend { padding: 0; font-size: 15px; font-weight: 700; }
+#cores { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 8px; }
+#cores input { appearance: none; width: 44px; height: 44px; margin: 0; border-radius: 6px; background: var(--c); cursor: pointer; }
+#cores input:checked { outline: 3px solid var(--tinta); outline-offset: 2px; }
+:is(input, select, textarea, button):focus-visible { outline: 3px solid var(--tinta); outline-offset: 2px; }
+iframe { display: block; width: 100%; height: 680px; border: 10px solid var(--tinta); border-radius: 26px; background: #fff; }
+.ajuda { font-size: 15px; color: var(--fraca); margin: 8px 0 14px; }
+.falta { margin: -6px 0 14px; color: #a81d1d; font-size: 15px; }
+.preco { padding: 30px 16px; border-top: 2px solid var(--linha); }
+.preco > * { max-width: 62ch; }
+.preco h2 { font-size: 30px; }
+.preco li { margin-bottom: 6px; }
+button { min-height: 56px; width: 100%; max-width: 420px; padding: 12px 18px; border: 0; border-radius: 6px; background: #0b6b3a; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+button:hover { background: #08552d; }
+#estado { min-height: 1.5em; overflow-wrap: anywhere; font-weight: 700; }
+footer { padding: 20px 16px 40px; color: var(--fraca); font-size: 15px; }

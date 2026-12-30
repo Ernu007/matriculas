@@ -1,0 +1,68 @@
+{
+  "proposta": true,
+  "ano": "2027",
+  "prazo": "",
+  "nota": "",
+  "transporte": false,
+  "tipo": "escola",
+  "nome": "Centro Infantil e Externato Junica",
+  "zap": "258825629468",
+  "zona": "Rua da Liberdade 754, Machava-Sede",
+  "taxa": null,
+  "cor": "roxo",
+  "classes": [
+    {
+      "n": "Pré",
+      "p": null
+    },
+    {
+      "n": "1ª classe",
+      "p": null
+    },
+    {
+      "n": "2ª classe",
+      "p": null
+    },
+    {
+      "n": "3ª classe",
+      "p": null
+    },
+    {
+      "n": "4ª classe",
+      "p": null
+    },
+    {
+      "n": "5ª classe",
+      "p": null
+    },
+    {
+      "n": "6ª classe",
+      "p": null
+    },
+    {
+      "n": "7ª classe",
+      "p": null
+    },
+    {
+      "n": "8ª classe",
+      "p": null
+    },
+    {
+      "n": "9ª classe",
+      "p": null
+    },
+    {
+      "n": "10ª classe",
+      "p": null
+    },
+    {
+      "n": "11ª classe",
+      "p": null
+    },
+    {
+      "n": "12ª classe",
+      "p": null
+    }
+  ],
+  "docs": []
+}

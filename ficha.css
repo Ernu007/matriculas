@@ -1,0 +1,48 @@
+/* A ficha é uma folha de caderno escolar: linhas azuis e margem vermelha. Sem imagens nem letras da rede: abre depressa com pouca internet. */
+:root { --cor: #1d4fa3; --tinta: #1b2333; --fraca: #55607a; --linha: #c3d5ee; --margem: #e2a0a0; --papel: #fff; --fundo: #eef2f8; --erro: #a81d1d; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--fundo); color: var(--tinta); font: 17px/1.5 Verdana, "Segoe UI", system-ui, sans-serif; }
+.aviso { margin: 0; padding: 9px 18px; background: #ffe9a8; color: #4b3800; font-size: 14px; text-align: center; }
+.topo { background: var(--cor); color: #fff; padding: 30px 20px 54px; }
+.topo > * { max-width: 620px; margin-inline: auto; }
+.topo p { margin-block: 0; font-size: 16px; }
+.topo .ano { font-weight: 700; }
+h1 { font-size: clamp(28px, 8vw, 42px); line-height: 1.12; margin-block: 6px 10px; letter-spacing: -.02em; text-wrap: balance; overflow-wrap: anywhere; }
+.topo .prazo { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgb(255 255 255 / .4); }
+main { max-width: 660px; margin: -30px auto 0; padding: 0 14px; }
+fieldset { border: 0; margin: 0 0 14px; padding: 20px 18px; background: var(--papel); border-radius: 6px; min-width: 0; }
+legend { float: left; width: 100%; padding: 0; margin-bottom: 12px; font-size: 21px; font-weight: 700; }
+legend + * { clear: both; }
+.classes { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 8px; }
+.classes label { position: relative; display: flex; flex-direction: column; min-height: 66px; padding: 10px 12px; border: 2px solid var(--linha); border-radius: 6px; cursor: pointer; }
+.classes input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.classes .cl { font-weight: 700; overflow-wrap: anywhere; }
+.classes .pr { font-size: 14px; color: var(--fraca); }
+.classes label:has(:checked) { border-color: var(--cor); background: var(--cor); color: #fff; }
+.classes label:has(:checked) .pr { color: #fff; }
+.classes label:has(:focus-visible) { outline: 3px solid var(--tinta); outline-offset: 2px; }
+.caderno { padding-left: 44px; background: linear-gradient(90deg, transparent 29px, var(--margem) 29px 31px, transparent 31px) var(--papel); }
+.caderno label:not(.marca) { display: block; margin-bottom: 14px; }
+.caderno label:not(.marca) span { display: block; font-size: 14px; color: var(--fraca); }
+.caderno input:not([type=radio], [type=checkbox]) { width: 100%; min-height: 44px; padding: 6px 0; border: 0; border-bottom: 2px solid var(--linha); border-radius: 0; background: none; color: var(--tinta); font: inherit; font-size: 19px; }
+.caderno input:not([type=radio], [type=checkbox]):focus { outline: 0; border-color: var(--cor); }
+.caderno input[aria-invalid=true] { border-color: var(--erro) !important; }
+.marca { display: flex; gap: 12px; align-items: center; min-height: 44px; cursor: pointer; }
+.marca input { width: 22px; height: 22px; flex: none; margin: 0; accent-color: var(--cor); }
+.falta { margin: -6px 0 14px; color: var(--erro); font-size: 15px; }
+.classes + .falta { margin: 10px 0 0; }
+.ajuda { margin: 0 0 8px; font-size: 15px; color: var(--fraca); }
+.conta { margin: 0 0 14px; padding: 14px 18px; background: var(--papel); border-radius: 6px; }
+.conta p { display: flex; justify-content: space-between; gap: 16px; margin: 4px 0; }
+.conta b { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.conta .total { margin-top: 10px; padding-top: 10px; border-top: 2px solid var(--linha); font-size: 20px; }
+.nota { margin: 0 4px 14px; }
+button { width: 100%; min-height: 58px; margin-bottom: 10px; padding: 12px 16px; border: 0; border-radius: 6px; background: #0b6b3a; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+button:hover { background: #08552d; }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+.erro { padding: 20px; background: var(--papel); border-radius: 6px; }
+footer { max-width: 660px; margin: 14px auto 40px; padding: 0 18px; display: flex; flex-wrap: wrap; gap: 6px 26px; }
+footer a { min-height: 44px; display: inline-flex; align-items: center; color: var(--tinta); }
+.previa { margin-bottom: 14px; padding: 16px; background: #d9f2d3; border-radius: 6px; }
+.previa pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: 15px; }

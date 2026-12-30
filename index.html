@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matrículas pelo WhatsApp, com a ficha já preenchida | GBS</title>
+<meta name="description" content="Escreve as classes e os preços da tua escola e recebe uma página de matrícula a funcionar. 1.500 MT até 31 de Março de 2027.">
+<link rel="stylesheet" href="monta.css">
+</head>
+<body>
+<header>
+  <h1>A matrícula chega ao teu WhatsApp já preenchida</h1>
+  <p>Os pais escolhem a classe, vêem quanto pagam e enviam a ficha. A secretaria deixa de repetir preços e documentos a cada pessoa.</p>
+</header>
+<main>
+  <form id="monta" autocomplete="off">
+    <h2>Monta a página da tua escola</h2>
+    <label>Tipo<select id="tipo"></select></label>
+    <label>Nome<input id="nome" maxlength="60" placeholder="Colégio Exemplo"></label>
+    <label>WhatsApp da secretaria<input id="zap" type="tel" inputmode="tel" maxlength="20" placeholder="84 000 0000" aria-describedby="e-zap"></label>
+    <p class="falta" id="e-zap" hidden>O número deve ter 9 dígitos e começar por 82 a 87.</p>
+    <label>Bairro ou morada<input id="zona" maxlength="90" placeholder="Bairro, cidade"></label>
+    <label>Prazo (se houver)<input id="prazo" maxlength="60" placeholder="Matrículas até 28 de Janeiro"></label>
+    <label><span id="l-taxa">Taxa de matrícula</span> (MT)<input id="taxa" inputmode="numeric" maxlength="9" placeholder="1500"></label>
+    <label><span id="l-classes">Classes e mensalidades</span>, uma por linha
+      <textarea id="classes" rows="7" aria-describedby="a-classes"></textarea></label>
+    <p class="ajuda" id="a-classes">Escreve assim: 1ª classe = 1700. Sem preço, aparece "a confirmar".</p>
+    <label>Documentos pedidos, um por linha<textarea id="docs" rows="4"></textarea></label>
+    <label class="marca"><input type="checkbox" id="transporte"> A escola tem transporte</label>
+    <fieldset><legend>Cor da escola</legend><div id="cores"></div></fieldset>
+  </form>
+  <section class="ver" aria-label="Pré-visualização">
+    <iframe id="tela" title="Como os pais vêem a página" src="about:blank"></iframe>
+    <p class="ajuda">Experimenta: escolhe uma classe, preenche a ficha e carrega no botão verde. Aqui nada é enviado.</p>
+  </section>
+</main>
+<section class="preco">
+  <h2>1.500 MT, uma vez</h2>
+  <p>Vale até 31 de Março de 2027. Inclui:</p>
+  <ul>
+    <li>um endereço curto só da tua escola, para pôr no Facebook e no estado do WhatsApp;</li>
+    <li>a página sem o aviso de proposta;</li>
+    <li>mudanças de preços, classes e documentos até essa data.</li>
+  </ul>
+  <p>Não recebe pagamentos: os pais pagam à escola, como hoje. Não guarda dados dos alunos: a ficha vai directa para o vosso WhatsApp. Não prometemos número de matrículas.</p>
+  <button type="button" id="copiar">Copiar o link da minha página</button>
+  <p id="estado" role="status"></p>
+  <p>Para ficares com ela, cola o link na conversa de WhatsApp com a GBS e escreve "quero".</p>
+</section>
+<footer>GBS, Growth &amp; Business Solutions, Moçambique</footer>
+<script type="module" src="monta.js"></script>
+</body>
+</html>

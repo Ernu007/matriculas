@@ -1,0 +1,32 @@
+{
+  "proposta": true,
+  "ano": "2027",
+  "prazo": "",
+  "nota": "Exames à parte: teórico 2.500 MT e prático 2.000 MT.",
+  "transporte": false,
+  "tipo": "conducao",
+  "nome": "Escola de Condução Grande Matola",
+  "zap": "258841818218",
+  "zona": "Av. 25 de Setembro 1036, Matola",
+  "taxa": null,
+  "cor": "verde",
+  "classes": [
+    {
+      "n": "Ligeiro (B)",
+      "p": 8300
+    },
+    {
+      "n": "Pesado (C1)",
+      "p": null
+    },
+    {
+      "n": "Averbamento",
+      "p": null
+    },
+    {
+      "n": "Reciclagem",
+      "p": null
+    }
+  ],
+  "docs": []
+}

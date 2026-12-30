@@ -1,0 +1,60 @@
+{
+  "proposta": true,
+  "ano": "2027",
+  "prazo": "",
+  "nota": "",
+  "transporte": false,
+  "tipo": "escola",
+  "nome": "Colégio Mira Flor",
+  "zap": "258870595897",
+  "zona": "Bairro de Tsalala, Machava, Matola",
+  "taxa": 1500,
+  "cor": "azul",
+  "classes": [
+    {
+      "n": "1ª classe",
+      "p": 1700
+    },
+    {
+      "n": "2ª classe",
+      "p": 1800
+    },
+    {
+      "n": "3ª classe",
+      "p": 1900
+    },
+    {
+      "n": "4ª classe",
+      "p": 1900
+    },
+    {
+      "n": "5ª classe",
+      "p": 2000
+    },
+    {
+      "n": "6ª classe",
+      "p": 2100
+    },
+    {
+      "n": "7ª classe",
+      "p": 2500
+    },
+    {
+      "n": "8ª classe",
+      "p": 2700
+    },
+    {
+      "n": "9ª classe",
+      "p": 2900
+    },
+    {
+      "n": "10ª classe",
+      "p": 3000
+    }
+  ],
+  "docs": [
+    "BI, cédula pessoal ou boletim de nascimento",
+    "3 fotos tipo passe",
+    "Declaração de passagem (2ª a 10ª classe)"
+  ]
+}

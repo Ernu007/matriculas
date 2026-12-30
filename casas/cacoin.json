@@ -1,0 +1,28 @@
+{
+  "proposta": true,
+  "ano": "2027",
+  "prazo": "",
+  "nota": "Preços da campanha de Outubro de 2026. O centro confirma os de 2027.",
+  "transporte": false,
+  "tipo": "cursos",
+  "nome": "Cacoin Training Center",
+  "zap": "258851863415",
+  "zona": "Circular Intaka, Muhalaze e Zimpeto",
+  "taxa": 0,
+  "cor": "vinho",
+  "classes": [
+    {
+      "n": "Informática Intermédia + Dashboards",
+      "p": 1500
+    },
+    {
+      "n": "Inglês Intensivo, Nível 1",
+      "p": 1000
+    },
+    {
+      "n": "Pacote dos dois cursos",
+      "p": 2500
+    }
+  ],
+  "docs": []
+}
