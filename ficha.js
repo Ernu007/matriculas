@@ -56,6 +56,8 @@ function mostra(oficial) {
   $('b-transp').hidden = !d.transporte;
   $('b-docs').hidden = !d.docs.length;
 
+  /* Nomes compridos (averbamentos, cursos) pedem caixas largas, para nenhuma palavra se partir. */
+  $('classes').classList.toggle('largas', d.classes.some((c) => c.n.length > 16));
   $('classes').replaceChildren(...d.classes.map((c) => cria('label', {},
     cria('input', { type: 'radio', name: 'classe', value: c.n }),
     cria('span', { className: 'cl', textContent: c.n }),
