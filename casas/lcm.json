@@ -1,0 +1,52 @@
+{
+  "proposta": true,
+  "tipo": "conducao",
+  "nome": "Escola de Condução LCM",
+  "zap": "258873874782",
+  "zona": "Rua da Rádio Moçambique 89, Matola",
+  "ano": "2027",
+  "prazo": "",
+  "nota": "1.ª prestação de 4.000 MT e o resto em duas, até 45 dias. INATRO à parte: dados 500, exame teórico 2.185, emissão 2.500 MT.",
+  "cor": "azul",
+  "taxa": null,
+  "transporte": false,
+  "classes": [
+    {
+      "n": "Ligeiros (B)",
+      "p": 9900
+    },
+    {
+      "n": "Ligeiros e Pesados (C1)",
+      "p": 11900
+    },
+    {
+      "n": "Motos (A)",
+      "p": 6100
+    },
+    {
+      "n": "Averbamento de Ligeiros a Pesados",
+      "p": 6600
+    },
+    {
+      "n": "Averbamento Profissional (G)",
+      "p": 6100
+    },
+    {
+      "n": "Averbamento Serviços Públicos (P)",
+      "p": 6100
+    },
+    {
+      "n": "Averbamento Cargas Perigosas (D)",
+      "p": 6100
+    }
+  ],
+  "docs": [
+    "Atestado médico e cópia",
+    "3 fotocópias do BI",
+    "Registo criminal e cópia",
+    "3 fotografias tipo passe",
+    "Cópia do NUIT",
+    "Declaração de serviço militar e cópia",
+    "3 fotocópias da carta (só averbamento)"
+  ]
+}
